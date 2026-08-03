@@ -301,7 +301,15 @@ window.SkyI18n = (() => {
 
   function t(key) {
     const pack = dict[current] || dict.zh;
-    return pack[key] ?? dict.zh[key] ?? key;
+    if (Object.prototype.hasOwnProperty.call(pack, key)) return pack[key];
+    if (Object.prototype.hasOwnProperty.call(dict.zh, key)) return dict.zh[key];
+    return key;
+  }
+
+  function has(key) {
+    const pack = dict[current] || dict.zh;
+    return Object.prototype.hasOwnProperty.call(pack, key)
+      || Object.prototype.hasOwnProperty.call(dict.zh, key);
   }
 
   function wmo(code) {
@@ -328,19 +336,25 @@ window.SkyI18n = (() => {
   function applyStatic() {
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
+      // Never paint raw keys (e.g. "manualOpenBtn") when translation file is outdated
+      if (!has(key)) return;
       const val = t(key);
-      if (val != null) el.textContent = val;
+      if (val == null || Array.isArray(val)) return;
+      el.textContent = val;
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-      el.placeholder = t(el.getAttribute("data-i18n-placeholder"));
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (!has(key)) return;
+      el.placeholder = t(key);
     });
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
-      el.setAttribute("aria-label", t(el.getAttribute("data-i18n-aria")));
+      const key = el.getAttribute("data-i18n-aria");
+      if (!has(key)) return;
+      el.setAttribute("aria-label", t(key));
     });
-    const title = t("pageTitle");
-    if (title) document.title = title;
+    if (has("pageTitle")) document.title = t("pageTitle");
     const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", t("pageDesc"));
+    if (desc && has("pageDesc")) desc.setAttribute("content", t("pageDesc"));
 
     const chips = document.querySelectorAll("#quickChips .chip");
     const names = t("chips");
@@ -356,5 +370,5 @@ window.SkyI18n = (() => {
     document.documentElement.lang = locale();
   }
 
-  return { LANGS, init, setLang, getLang, t, wmo, locale, applyStatic, dict };
+  return { LANGS, init, setLang, getLang, t, has, wmo, locale, applyStatic, dict };
 })();

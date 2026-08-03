@@ -6,7 +6,7 @@
 declare(strict_types=1);
 
 define('APP_NAME', 'SkySoft Weather');
-define('APP_VERSION', '1.0.0');
+define('APP_VERSION', '1.0.1');
 define('APP_AUTHOR', 'Desmond Liew');
 define('APP_COPYRIGHT_YEAR', '2026');
 define('BASE_PATH', dirname(__DIR__));

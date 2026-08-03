@@ -24,7 +24,7 @@ $footer_ver    = defined('APP_VERSION') ? APP_VERSION : '';
       All Rights Reserved.
     </p>
     <p class="footer-manual-link">
-      <button type="button" class="footer-manual-btn" id="footerManualBtn" data-i18n="manualOpenBtn">用户手册</button>
+      <button type="button" class="footer-manual-btn" id="footerManualBtn" data-i18n="manualOpenBtn">Manual</button>
     </p>
   </div>
 </footer>

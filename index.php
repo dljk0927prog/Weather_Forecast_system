@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/config.php';
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=<?= rawurlencode(APP_VERSION) ?>">
 </head>
 <body>
   <div class="bg-orbs" aria-hidden="true">
@@ -52,7 +52,7 @@ require_once __DIR__ . '/includes/config.php';
           <path d="M5 4.5A3 3 0 0 1 8 1.5h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
           <path d="M9 8.5h6.5M9 12h6.5M9 15.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
         </svg>
-        <span data-i18n="manualOpenBtn">用户手册</span>
+        <span data-i18n="manualOpenBtn">Manual</span>
       </button>
       <div class="lang-dropdown" id="langSwitch">
         <button type="button" class="lang-trigger" id="langTrigger" data-i18n-aria="langAria" aria-label="切换语言" aria-haspopup="listbox" aria-expanded="false">
@@ -194,8 +194,8 @@ require_once __DIR__ . '/includes/config.php';
   <?php require __DIR__ . '/includes/manual.php'; ?>
 
   <div class="toast" id="toast" hidden></div>
-  <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/manual.js"></script>
-  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/i18n.js?v=<?= rawurlencode(APP_VERSION) ?>"></script>
+  <script src="assets/js/manual.js?v=<?= rawurlencode(APP_VERSION) ?>"></script>
+  <script src="assets/js/app.js?v=<?= rawurlencode(APP_VERSION) ?>" defer></script>
 </body>
 </html>
