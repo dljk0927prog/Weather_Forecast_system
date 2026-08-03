@@ -23,5 +23,8 @@ $footer_ver    = defined('APP_VERSION') ? APP_VERSION : '';
       <?php echo htmlspecialchars($footer_author, ENT_QUOTES, 'UTF-8'); ?>.
       All Rights Reserved.
     </p>
+    <p class="footer-manual-link">
+      <button type="button" class="footer-manual-btn" id="footerManualBtn" data-i18n="manualOpenBtn">用户手册</button>
+    </p>
   </div>
 </footer>

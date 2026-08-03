@@ -63,6 +63,8 @@ window.SkyI18n = (() => {
       searchFailed: "搜索失败",
       countriesFailed: "国家列表加载失败",
       langAria: "切换语言",
+      manualOpenBtn: "用户手册",
+      manualOpenAria: "打开用户手册",
       chips: ["北京", "上海", "东京", "新加坡", "伦敦", "纽约"],
       wmo: {
         0: "晴朗", 1: "大部晴朗", 2: "局部多云", 3: "阴天",
@@ -129,6 +131,8 @@ window.SkyI18n = (() => {
       searchFailed: "Search failed",
       countriesFailed: "Failed to load countries",
       langAria: "Switch language",
+      manualOpenBtn: "Manual",
+      manualOpenAria: "Open user manual",
       chips: ["Beijing", "Shanghai", "Tokyo", "Singapore", "London", "New York"],
       wmo: {
         0: "Clear", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
@@ -195,6 +199,8 @@ window.SkyI18n = (() => {
       searchFailed: "検索に失敗しました",
       countriesFailed: "国リストの読み込みに失敗しました",
       langAria: "言語を切り替え",
+      manualOpenBtn: "マニュアル",
+      manualOpenAria: "マニュアルを開く",
       chips: ["北京", "上海", "東京", "シンガポール", "ロンドン", "ニューヨーク"],
       wmo: {
         0: "晴れ", 1: "おおむね晴れ", 2: "ところにより曇り", 3: "曇り",
@@ -261,6 +267,8 @@ window.SkyI18n = (() => {
       searchFailed: "Carian gagal",
       countriesFailed: "Gagal memuat senarai negara",
       langAria: "Tukar bahasa",
+      manualOpenBtn: "Manual",
+      manualOpenAria: "Buka manual pengguna",
       chips: ["Beijing", "Shanghai", "Tokyo", "Singapura", "London", "New York"],
       wmo: {
         0: "Cerah", 1: "Kebanyakan cerah", 2: "Sebahagian berawan", 3: "Mendung",

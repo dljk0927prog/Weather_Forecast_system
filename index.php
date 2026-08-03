@@ -46,6 +46,14 @@ require_once __DIR__ . '/includes/config.php';
 
     <div class="topbar-actions">
       <p class="topbar-note" data-i18n="topbarNote">全球 · A–Z 国家 · 7 日预报</p>
+      <button type="button" class="manual-open-btn" id="manualOpenBtn" data-i18n-aria="manualOpenAria" aria-label="打开用户手册">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path d="M5 4.5h11.5A2.5 2.5 0 0 1 19 7v12.5H8A3 3 0 0 0 5 22.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M5 4.5A3 3 0 0 1 8 1.5h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M9 8.5h6.5M9 12h6.5M9 15.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span data-i18n="manualOpenBtn">用户手册</span>
+      </button>
       <div class="lang-dropdown" id="langSwitch">
         <button type="button" class="lang-trigger" id="langTrigger" data-i18n-aria="langAria" aria-label="切换语言" aria-haspopup="listbox" aria-expanded="false">
           <span class="lang-trigger-icon" aria-hidden="true">
@@ -183,9 +191,11 @@ require_once __DIR__ . '/includes/config.php';
   </main>
 
   <?php require __DIR__ . '/includes/footer.php'; ?>
+  <?php require __DIR__ . '/includes/manual.php'; ?>
 
   <div class="toast" id="toast" hidden></div>
   <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/manual.js"></script>
   <script src="assets/js/app.js" defer></script>
 </body>
 </html>

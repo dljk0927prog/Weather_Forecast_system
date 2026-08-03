@@ -209,6 +209,7 @@
     if (lastWeatherData && stageMode === "weather") {
       renderWeather(lastWeatherData);
     }
+    window.dispatchEvent(new CustomEvent("skysoft:langchange"));
   }
 
   /* —— Countries A–Z —— */
@@ -564,6 +565,7 @@
 
   /* —— Boot —— */
   applyLanguage();
+  if (window.SkyManual) window.SkyManual.init();
   loadCountries().catch((err) => {
     showToast(err.message || t("countriesFailed"));
   });
