@@ -125,8 +125,7 @@ button, input {
 }
 
 .topbar,
-.shell,
-.site-footer {
+.shell {
   position: relative;
 }
 
@@ -135,8 +134,7 @@ button, input {
   z-index: 100;
 }
 
-.shell,
-.site-footer {
+.shell {
   z-index: 1;
 }
 
@@ -1168,12 +1166,47 @@ button, input {
 }
 
 .site-footer {
+  position: relative;
+  z-index: 1;
   text-align: center;
-  padding: 0 1.5rem 2rem;
-  color: var(--ink-mute);
-  font-size: 0.85rem;
-  font-weight: 600;
+  padding: 1.75rem 1.5rem 2.4rem;
 }
+
+.footer-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.15rem 1.35rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(14px);
+}
+
+.footer-brand-line {
+  width: 48px;
+  height: 3px;
+  margin: 0 auto 0.85rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7ec8d8, #3da9bc, #f0b429);
+  opacity: 0.85;
+}
+
+.footer-credit {
+  margin: 0 0 0.45rem;
+  color: var(--ink-mute);
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.footer-copyright {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  font-weight: 750;
+  letter-spacing: 0.01em;
+}
+
 
 .toast {
   position: fixed;

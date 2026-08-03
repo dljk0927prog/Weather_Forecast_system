@@ -182,9 +182,7 @@ require_once __DIR__ . '/includes/config.php';
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p data-i18n="footer">数据来源 Open-Meteo · <?= htmlspecialchars(APP_NAME) ?> v<?= htmlspecialchars(APP_VERSION) ?></p>
-  </footer>
+  <?php require __DIR__ . '/includes/footer.php'; ?>
 
   <div class="toast" id="toast" hidden></div>
   <script src="assets/js/i18n.js"></script>
