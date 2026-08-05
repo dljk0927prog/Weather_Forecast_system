@@ -69,6 +69,8 @@ Weather_Forecast_system/
 └── README.md
 ```
 
+---
+
 ## ⬇️ Download & Run on Localhost
 
 1. Download this project from GitHub:  
