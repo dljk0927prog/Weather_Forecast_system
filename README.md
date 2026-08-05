@@ -123,19 +123,15 @@ That’s it — you can start using the system right away.
 |---|---|
 | ![Home](assets/screenshots/home.png) | ![Weather Forecast](assets/screenshots/weather-forecast.png) |
 
-| Countries A–Z | Language Switch |
-|---|---|
-| ![Countries A-Z](assets/screenshots/countries-az.png) | ![Language Switch](assets/screenshots/language-switch.png) |
-
-| User Manual |
+| Countries A–Z |
 |---|
-| ![User Manual](assets/screenshots/user-manual.png) |
+| ![Countries A-Z](assets/screenshots/countries-az.png) |
 
 ---
 
 ## 🎬 Demo Video
 
-Demo video coming soon.
+👉 **[Watch Demo Video](https://drive.google.com/file/d/1GQ-hWQhbJ0eMIr907lNNkywDMk_iIWUr/view?usp=sharing)**
 
 ---
 
@@ -144,7 +140,8 @@ Demo video coming soon.
 | Resource | Link |
 |---|---|
 | 🌐 Live URL | [desmondliewjiankai.kolejsynergy.com/Weather_Forecast_system](https://desmondliewjiankai.kolejsynergy.com/Weather_Forecast_system/) |
-| 💻 Local (XAMPP) | http://localhost/Weather_Forecast_system/ |
+| 🎬 Demo Video | [Watch on Google Drive](https://drive.google.com/file/d/1GQ-hWQhbJ0eMIr907lNNkywDMk_iIWUr/view?usp=sharing) |
+| 💻 Local (XAMPP) | `http://localhost/Weather_Forecast_system/` |
 | 📦 GitHub Repository | [dljk0927prog/Weather_Forecast_system](https://github.com/dljk0927prog/Weather_Forecast_system) |
 
 ---
