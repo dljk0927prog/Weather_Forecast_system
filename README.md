@@ -143,7 +143,6 @@ That’s it — you can start using the system right away.
 
 | Resource | Link |
 |---|---|
-| 🌐 Live URL | [desmondliewjiankai.kolejsynergy.com/Weather_Forecast_system](https://desmondliewjiankai.kolejsynergy.com/Weather_Forecast_system/) |
 | 🎬 Demo Video | [Watch on Google Drive](https://drive.google.com/file/d/1GQ-hWQhbJ0eMIr907lNNkywDMk_iIWUr/view?usp=sharing) |
 | 💻 Local (XAMPP) | `http://localhost/Weather_Forecast_system/` |
 | 📦 GitHub Repository | [dljk0927prog/Weather_Forecast_system](https://github.com/dljk0927prog/Weather_Forecast_system) |
