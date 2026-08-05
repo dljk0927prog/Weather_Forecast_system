@@ -41,50 +41,52 @@ Search history / favorites work when MySQL is configured. The app still runs for
 
 ## 📁 Project Structure
 
-`
+```
 Weather_Forecast_system/
-├── index.php                 # Main weather UI
+├── index.php
 ├── api/
-│   ├── countries.php         # A–Z country list API
-│   ├── search.php            # Geocoding search
-│   ├── weather.php           # Forecast proxy
-│   └── history.php           # Optional history / favorites
+│   ├── countries.php
+│   ├── search.php
+│   ├── weather.php
+│   └── history.php
 ├── assets/
-│   ├── css/style.css
-│   ├── js/i18n.js            # Multilingual strings
-│   ├── js/app.js             # Main frontend logic
-│   ├── js/manual.js          # User manual content
-│   ├── data/countries.json   # Country + capital coords
-│   └── screenshots/          # README gallery images
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── i18n.js
+│   │   └── manual.js
+│   ├── data/
+│   │   └── countries.json
+│   └── screenshots/
 ├── includes/
-│   ├── config.php            # App + DB settings
+│   ├── config.php
 │   ├── db.php
 │   ├── footer.php
 │   └── manual.php
-├── sql/schema.sql            # Tables only (iFastNet-safe)
+├── sql/
+│   └── schema.sql
 └── README.md
-`
-
----
+```
 
 ## ⬇️ Download & Run on Localhost
 
 1. Download this project from GitHub:  
    **[Code → Download ZIP](https://github.com/dljk0927prog/Weather_Forecast_system)**  
    or clone:
-   `ash
-   git clone https://github.com/dljk0927prog/Weather_Forecast_system.git
-   `
+```bash
+git clone https://github.com/dljk0927prog/Weather_Forecast_system.git
+```
 2. Extract the ZIP (if downloaded), then rename the folder to Weather_Forecast_system.
 3. Put the folder into XAMPP:
-   `
-   C:\xampp\htdocs\Weather_Forecast_system\
-   `
+```
+C:\xampp\htdocs\Weather_Forecast_system\
+```
 4. Open **XAMPP Control Panel** and start **Apache**.
 5. Open your browser and go to:
-   `
-   http://localhost/Weather_Forecast_system/
-   `
+```
+http://localhost/Weather_Forecast_system/
+```
 
 That’s it — you can start using the system right away.
 
